@@ -1,0 +1,83 @@
+# Copyright (C) 2025 Fetchto WooCommerce Integration
+# This file is distributed under the same license as the Fetchto WooCommerce Integration package.
+msgid ""
+msgstr ""
+"Project-Id-Version: Fetchto WooCommerce Integration 1.0.0\n"
+"Report-Msgid-Bugs-To: https://example.com\n"
+"POT-Creation-Date: 2025-09-05 00:00:00+00:00\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+
+#: includes/admin/class-fetchto-admin.php:XX
+msgid "Fetchto Settings"
+msgstr ""
+
+msgid "Main Settings"
+msgstr ""
+
+msgid "Seller ID"
+msgstr ""
+
+msgid "HMAC Key (Base64)"
+msgstr ""
+
+msgid "Secret Key (Base64)"
+msgstr ""
+
+msgid "Tracking Base URL"
+msgstr ""
+
+msgid "Enter the base URL for tracking (e.g., http://tracking.example.com/)."
+msgstr ""
+
+msgid "Shipping Details Placement"
+msgstr ""
+
+msgid "The plugin dynamically scans WooCommerce and your theme for available pages and endpoints (like Dashboard, Orders, Addresses). Use the shortcode"
+msgstr ""
+
+msgid "Save"
+msgstr ""
+
+msgid "Reset"
+msgstr ""
+
+msgid "Fetchto Details"
+msgstr ""
+
+msgid "Courier Name:"
+msgstr ""
+
+msgid "Status:"
+msgstr ""
+
+msgid "AWB:"
+msgstr ""
+
+#: includes/public/class-fetchto-public.php:XX
+msgid "Fetchto Tracking Details"
+msgstr ""
+
+msgid "Detail"
+msgstr ""
+
+msgid "Value"
+msgstr ""
+
+msgid "Courier Name"
+msgstr ""
+
+msgid "Status"
+msgstr ""
+
+msgid "AWB"
+msgstr ""
+
+msgid "Tracking:"
+msgstr ""
+
+#. Add more msgids from other __/esc_html_e in code...
